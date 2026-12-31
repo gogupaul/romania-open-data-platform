@@ -1,0 +1,1 @@
+{"id":["freq","tra_infr","unit","geo","time"],"size":[1,1,1,2,3],"value":{"0":76515.495,"3":997,"4":1137,"5":1268},"status":{},"dimension":{"freq":{"category":{"index":{"A":0}}},"tra_infr":{"category":{"index":{"MWAY":0}}},"unit":{"category":{"index":{"KM":0}}},"geo":{"category":{"index":{"EU27_2020":0,"RO":1}}},"time":{"category":{"index":{"2023":0,"2024":1,"2025":2}}}}}

@@ -1,0 +1,1 @@
+{"id":["freq","unit","tra_mode","geo","time"],"size":[1,1,1,2,2],"value":{"0":16.9,"1":16.6,"2":24.0,"3":21.2},"status":{"0":"e","1":"e"},"dimension":{"freq":{"category":{"index":{"A":0}}},"unit":{"category":{"index":{"PC":0}}},"tra_mode":{"category":{"index":{"RAIL":0}}},"geo":{"category":{"index":{"EU27_2020":0,"RO":1}}},"time":{"category":{"index":{"2023":0,"2024":1}}}}}
