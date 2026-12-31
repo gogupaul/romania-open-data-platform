@@ -35,7 +35,7 @@ def number(value, unit: str) -> str:
         return "n/a"
     if abs(value) >= 1000:
         return f"{value:,.0f}"
-    return f"{value:.4f}" if unit.startswith("EUR") else f"{value:.1f}"
+    return f"{value:.4f}" if unit.startswith("EUR") else f"{value:.0f}" if unit == "km" else f"{value:.1f}"
 
 
 def markdown_table(header: list[str], rows: list[list[str]]) -> str:
