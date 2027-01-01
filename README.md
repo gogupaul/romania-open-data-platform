@@ -1,5 +1,7 @@
 # Romania open data platform
 
+![Romania open data platform: headline result](docs/banner.png)
+
 **Is Romania catching up with the EU on its economy, energy and transport?**
 
 A small end-to-end data platform that answers this from two public APIs that need no key: orchestrated
